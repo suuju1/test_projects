@@ -1,1 +1,1 @@
-ai study
+# ai study project
